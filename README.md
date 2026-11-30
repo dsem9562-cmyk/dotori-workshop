@@ -1,3 +1,7 @@
+# 도토리 공방 · 요청 폴더 구조 버전
+
+[파일별 대응표와 병합 안내](docs/STRUCTURE_MAPPING.md)를 먼저 확인하세요. 기존 프로젝트 파일을 일괄 덮어쓰지 마세요. Firebase 실제 설정과 백엔드 구현은 포함하지 않습니다.
+
 # 도토리 공방 · 공동 작업 자료
 
 ![도토리 공방 로고](assets/brand/logo.jpg)
@@ -47,9 +51,9 @@ macOS/Linux에서 쓰면 플랫폼 목록을 해당 운영체제에 맞게 바�
 | 위치 | 용도 |
 | --- | --- |
 | lib/main.dart | 앱·전체 UI 검색 목록 |
-| lib/screen_registry.dart | 69개 화면 라우팅·목록 |
-| lib/screens/ | 화면당 Dart 클래스 1개 |
-| lib/widgets/ui_kit.dart | 공통 색·컴포넌트·UI 입력·시연 화면 이동 |
+| lib/preview/screen_registry.dart | 69개 화면 라우팅·목록 |
+| lib/preview/screens/ | 화면당 Dart 클래스 1개 |
+| lib/preview/widgets/ui_kit.dart | 공통 색·컴포넌트·UI 입력·시연 화면 이동 |
 | assets/brand/ | 제공받은 로고와 공방 그림 원본 |
 | assets/samples/ | 제공받은 그림을 시연용으로 사용 |
 | screen_manifest.json | 화면 번호·설명·코드 경로 |

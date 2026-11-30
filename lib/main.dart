@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'screen_registry.dart';
-import 'widgets/ui_kit.dart';
+import 'preview/screen_registry.dart';
+import 'preview/widgets/ui_kit.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
